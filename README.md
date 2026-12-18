@@ -186,6 +186,4 @@ Models smaller than 3B tend to skip tools or invent arguments, so `llama3.2:3b` 
 - [ ] Loading real company documents
 - [ ] More tests
 
-## License
 
-Add a license file (for example MIT) before sharing the project publicly.
